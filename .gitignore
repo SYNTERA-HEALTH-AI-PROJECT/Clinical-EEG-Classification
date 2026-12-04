@@ -1,0 +1,45 @@
+# Python/Notebook
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+# Raw data, model outputs and caches
+data/
+datasets/
+raw_data/
+private/
+secrets/
+outputs/
+checkpoints/
+cache/
+*.edf
+*.fif
+*.set
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.hdf5
+*.mat
+*.parquet
+*.log
+# Archives, except source archives explicitly needed
+*.zip
+*.7z
+*.tar
+*.tar.gz
+# R13 participant-level output directories
+job[0-9][0-9][0-9][0-9][0-9]/
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

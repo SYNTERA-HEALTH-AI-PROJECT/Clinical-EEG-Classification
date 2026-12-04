@@ -1,0 +1,50 @@
+{
+  "output_root": "/content/drive/MyDrive/ASEEG2/Revision/CLINICAL_EEG_REVISION_RESULTS/R09_CROSS_COHORT",
+  "official_repo": "/content/MTDNet",
+  "official_repo_url": "https://github.com/unimib-islab/MTDNet.git",
+  "official_commit": "d545846321331d74684a3f86e20d9e0a7bb4b20d",
+  "registry_csv": "/content/drive/MyDrive/ASEEG2/Revision/R09_CROSS_COHORT/datasets_registry.csv",
+  "raw_manifest_csv": "/content/drive/MyDrive/ASEEG2/Revision/R09_CROSS_COHORT/participants_manifest.csv",
+  "r02_splits_root": "/content/drive/MyDrive/ASEEG2/Revision/CLINICAL_EEG_REVISION_RESULTS/R02_REPEATED_SPLITS",
+  "r07_aseeg_windows": {
+    "ASEEG_EC": "/content/drive/MyDrive/ASEEG_MTDNET_PHASE2/all_windows",
+    "ASEEG_EO": "/content/drive/MyDrive/ASEEG_EO_FULL_V5/WORK/01_all_windows"
+  },
+  "r04_adftd_cache": "/content/drive/MyDrive/ASEEG2/Revision/CLINICAL_EEG_REVISION_RESULTS/R04_ADFTD_PREPARED_CACHE",
+  "harmonize": {
+    "target_sfreq": 128,
+    "window_seconds": 1.0,
+    "window_overlap": 0.0,
+    "max_windows_per_participant": 256,
+    "min_windows_per_participant": 8,
+    "normalization": "train_only_channel_zscore",
+    "clip_z": 12,
+    "channel_sets": {
+      "SZ_16": ["F7", "F3", "F4", "F8", "T7", "C3", "Cz", "C4", "T8", "P7", "P3", "Pz", "P4", "P8", "O1", "O2"],
+      "Dementia_19": ["Fp1", "Fp2", "F7", "F3", "Fz", "F4", "F8", "T7", "C3", "Cz", "C4", "T8", "P7", "P3", "Pz", "P4", "P8", "O1", "O2"]
+    }
+  },
+  "training": {
+    "epochs": 30,
+    "batch_size": 128,
+    "windows_per_participant_per_epoch": 64,
+    "validation_windows_per_participant": 256,
+    "learning_rate": 0.0005,
+    "weight_decay": 1e-8,
+    "scheduler_gamma": 0.98,
+    "seeds": [2026, 2027, 2028],
+    "repeats": 10,
+    "outer_folds": 5,
+    "validation_fraction": 0.2,
+    "log_every_batches": 10,
+    "num_workers": 0,
+    "first_layer_ch": 64,
+    "lstm_nch": 16,
+    "post_lin_weights": [16],
+    "checkpoint_selection": "validation_balanced_accuracy"
+  },
+  "statistics": {"bootstrap_participants": 2000, "bootstrap_seed": 9717},
+  "require_verified_channels_for_cross_cohort": true,
+  "require_distinct_independence_group_for_cross_cohort": true,
+  "site_probe": {"max_windows": 64, "five_folds": true}
+}

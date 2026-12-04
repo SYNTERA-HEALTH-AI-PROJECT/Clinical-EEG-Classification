@@ -1,0 +1,157 @@
+{
+  "v5_summary": {
+    "status": "BLOCKED_SIGNAL_DUPLICATES",
+    "n_original_source": 153,
+    "n_header_eligible": 153,
+    "n_prepared": 153,
+    "class_counts": {
+      "SZ": 76,
+      "HC": 77
+    },
+    "n_cache_failed": 0,
+    "common_channels": [
+      "Fp1",
+      "Fp2",
+      "F7",
+      "F3",
+      "Fz",
+      "F4",
+      "F8",
+      "T7",
+      "C3",
+      "Cz",
+      "C4",
+      "T8",
+      "P7",
+      "P3",
+      "Pz",
+      "P4",
+      "P8",
+      "O1",
+      "O2"
+    ],
+    "integrity": {
+      "status": "FAILED_CROSS_SUBJECT_REUSE",
+      "n_subjects_checked": 153,
+      "n_windows_hashed": 1345,
+      "n_exact_duplicated_cross_subject_windows": 175,
+      "n_subjects_involved": 26,
+      "n_subject_pairs_detected": 25,
+      "warning": "An exact-window hash check does not prove absence of near-duplicate or differently processed reused signals."
+    },
+    "scientific_warning": "Within-cohort training only. Not untouched external evaluation. ASZED phase semantics and site/frequency confounding must be reported; ADFSU physical amplitude unit is not verified."
+  },
+  "v5_integrity": {
+    "status": "FAILED_CROSS_SUBJECT_REUSE",
+    "n_subjects_checked": 153,
+    "n_windows_hashed": 1345,
+    "n_exact_duplicated_cross_subject_windows": 175,
+    "n_subjects_involved": 26,
+    "n_subject_pairs_detected": 25,
+    "warning": "An exact-window hash check does not prove absence of near-duplicate or differently processed reused signals."
+  },
+  "observed_duplicates": {
+    "n_original_participant_ids": 153,
+    "n_label_HC": 77,
+    "n_label_SZ": 76,
+    "n_exact_reused_windows_reported": 175,
+    "n_duplicate_components": 1,
+    "n_participant_ids_affected": 26,
+    "n_after_excluding_all_affected": 127,
+    "n_HC_after_exclusion": 71,
+    "n_SZ_after_exclusion": 56,
+    "status": "EXCLUDE_ALL_DUPLICATE_COMPONENTS_FOR_ANY_OPTIONAL_EXPLORATORY_CV",
+    "scientific_warning": "Exact cross-subject windows were confirmed in V5. Exclusion is only a sensitivity cohort, not restored independent validation; sampling/device confounding remains.",
+    "duplicate_component_1": {
+      "participants": [
+        "ASZED_107",
+        "ASZED_108",
+        "ASZED_109",
+        "ASZED_110",
+        "ASZED_111",
+        "ASZED_112",
+        "ASZED_113",
+        "ASZED_114",
+        "ASZED_115",
+        "ASZED_116",
+        "ASZED_117",
+        "ASZED_118",
+        "ASZED_119",
+        "ASZED_120",
+        "ASZED_121",
+        "ASZED_122",
+        "ASZED_123",
+        "ASZED_124",
+        "ASZED_125",
+        "ASZED_126",
+        "ASZED_127",
+        "ASZED_128",
+        "ASZED_129",
+        "ASZED_130",
+        "ASZED_131",
+        "ASZED_132"
+      ],
+      "n": 26,
+      "diagnosis_counts": {
+        "SZ": 20,
+        "HC": 6
+      },
+      "sample_rates": {
+        "256.0": 26
+      }
+    }
+  },
+  "source_metadata_proxy_cv": {
+    "full_sampling_frequency": {
+      "status": "COMPLETE_DESCRIPTIVE_OOF",
+      "n": 153,
+      "n_sz": 76,
+      "n_hc": 77,
+      "accuracy": 0.6862745098039216,
+      "balanced_accuracy": 0.6862611073137389,
+      "auroc": 0.6542207792207793,
+      "predictor": "sfreq",
+      "validation": "5fold stratified OOF; source metadata only; not external or confirmatory"
+    },
+    "after_exclusion_sampling_frequency": {
+      "status": "COMPLETE_DESCRIPTIVE_OOF",
+      "n": 127,
+      "n_sz": 56,
+      "n_hc": 71,
+      "accuracy": 0.7795275590551181,
+      "balanced_accuracy": 0.795271629778672,
+      "auroc": 0.7684859154929579,
+      "predictor": "sfreq",
+      "validation": "5fold stratified OOF; source metadata only; not external or confirmatory"
+    },
+    "full_subset": {
+      "status": "COMPLETE_DESCRIPTIVE_OOF",
+      "n": 153,
+      "n_sz": 76,
+      "n_hc": 77,
+      "accuracy": 0.6862745098039216,
+      "balanced_accuracy": 0.6862611073137389,
+      "auroc": 0.6460184552289815,
+      "predictor": "source_subset",
+      "validation": "5fold stratified OOF; source metadata only; not external or confirmatory"
+    },
+    "after_exclusion_subset": {
+      "status": "COMPLETE_DESCRIPTIVE_OOF",
+      "n": 127,
+      "n_sz": 56,
+      "n_hc": 71,
+      "accuracy": 0.7795275590551181,
+      "balanced_accuracy": 0.795271629778672,
+      "auroc": 0.7696177062374245,
+      "predictor": "source_subset",
+      "validation": "5fold stratified OOF; source metadata only; not external or confirmatory"
+    }
+  },
+  "recommended_use": "Report V5 as DATASET INTEGRITY FAILURE, not model performance. Do not call V4 (77-person) external or full ASZED. Use R03-R11 core for Phase12 framing.",
+  "no_new_training_performed": true,
+  "cached_amplitude_check": {
+    "n_read": 26,
+    "n_complete_bag_hashes": 1,
+    "all_zero_across_read": false
+  }
+}

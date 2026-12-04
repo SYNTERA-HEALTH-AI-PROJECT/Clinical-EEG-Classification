@@ -1,0 +1,135 @@
+{
+  "revision_results_root_candidates": [
+    "/content/drive/MyDrive/ASEEG/Revision/CLINICAL_EEG_REVISION_RESULTS",
+    "/content/drive/MyDrive/ASEEG/Revision/CLINICAL_EEG_REVISION_RESULTS"
+  ],
+  "output_root": "/content/drive/MyDrive/ASEEG/Revision/CLINICAL_EEG_REVISION_RESULTS/R06_QC_FACTORIAL",
+  "official_repo": "/content/MTDNet",
+  "official_repo_url": "https://github.com/unimib-islab/MTDNet.git",
+  "official_commit": "d545846321331d74684a3f86e20d9e0a7bb4b20d",
+  "conditions": {
+    "ASEEG_EC": {
+      "all_window_root_candidates": [
+        "/content/drive/MyDrive/ASEEG_MTDNET_PHASE2/all_windows",
+        "/content/drive/MyDrive/ASEEG/ASEEG_MTDNET_PHASE2/all_windows",
+        "/content/drive/MyDrive/ASEEG/ASEEG_MTDNET_PHASE2/all_windows"
+      ],
+      "qc_manifest_candidates": [
+        "/content/drive/MyDrive/ASEEG_MTDNET_PHASE4/foundation_v1/qc_mapped_segment_manifest.csv",
+        "/content/drive/MyDrive/ASEEG/ASEEG_MTDNET_PHASE4/foundation_v1/qc_mapped_segment_manifest.csv",
+        "/content/drive/MyDrive/ASEEG/ASEEG_MTDNET_PHASE4/foundation_v1/qc_mapped_segment_manifest.csv"
+      ],
+      "phase1_5s_qc_candidates": [
+        "/content/drive/MyDrive/ASEEG_PHASE1/segment_manifest.csv",
+        "/content/drive/MyDrive/ASEEG/ASEEG_PHASE1/segment_manifest.csv",
+        "/content/drive/MyDrive/ASEEG/ASEEG_PHASE1/segment_manifest.csv"
+      ],
+      "quality_features_candidates": [
+        "/content/drive/MyDrive/ASEEG/ASEEG_MTDNET_PHASE7/waveform_features.csv",
+        "/content/drive/MyDrive/ASEEG/ASEEG_MTDNET_PHASE9/waveform_features.csv"
+      ],
+      "expected_subjects_all": 101,
+      "expected_subjects_common": 101,
+      "expected_hc": 50,
+      "expected_sz": 51
+    },
+    "ASEEG_EO": {
+      "all_window_root_candidates": [
+        "/content/drive/MyDrive/ASEEG_EO_FULL_V5/WORK/01_all_windows",
+        "/content/drive/MyDrive/ASEEG/ASEEG_EO_FULL_V5/WORK/01_all_windows"
+      ],
+      "qc_manifest_candidates": [
+        "/content/drive/MyDrive/ASEEG_EO_FULL_V5/WORK/02_qc_map/qc_mapped_segment_manifest.csv",
+        "/content/drive/MyDrive/ASEEG/ASEEG_EO_FULL_V5/WORK/02_qc_map/qc_mapped_segment_manifest.csv"
+      ],
+      "phase1_5s_qc_candidates": [
+        "/content/drive/MyDrive/ASEEG_EO_FULL_V5/WORK/00_preflight/EO_phase1_qc_5s.csv",
+        "/content/drive/MyDrive/ASEEG/ASEEG_EO_FULL_V5/WORK/00_preflight/EO_phase1_qc_5s.csv"
+      ],
+      "quality_features_candidates": [
+        "/content/drive/MyDrive/ASEEG_EO_FULL_V5/WORK/08_quality_proxy/raw_window_features.csv",
+        "/content/drive/MyDrive/ASEEG/ASEEG_EO_FULL_V5/WORK/08_quality_proxy/raw_window_features.csv"
+      ],
+      "legacy_result_zip_candidates": [
+        "/content/drive/MyDrive/ASEEG_PIPELINE_RESULTS/ASEEG_EO_FULL_RESULTS_V5.zip",
+        "/content/drive/MyDrive/ASEEG_EO_FULL_RESULTS_V5.zip",
+        "/content/drive/MyDrive/ASEEG/ASEEG_EO_FULL_RESULTS_V5.zip"
+      ],
+      "expected_subjects_all": 97,
+      "expected_subjects_common": 96,
+      "expected_hc": 50,
+      "expected_sz": 47,
+      "strict_zero_subjects": [
+        "sz17"
+      ]
+    }
+  },
+  "epochs": 30,
+  "windows_per_subject": 64,
+  "batch_size": 128,
+  "predict_batch_size": 256,
+  "learning_rate": 0.0005,
+  "weight_decay": 1e-08,
+  "scheduler_gamma": 0.98,
+  "model_seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "quality_alphas": [
+    0.0,
+    1.0,
+    2.0,
+    4.0
+  ],
+  "quality_selection_metric": "brier",
+  "equivalence_margin_accuracy": 0.03,
+  "bootstrap_draws": 5000,
+  "threshold_pairs": [
+    [
+      250.0,
+      125.0
+    ],
+    [
+      250.0,
+      150.0
+    ],
+    [
+      250.0,
+      175.0
+    ],
+    [
+      300.0,
+      125.0
+    ],
+    [
+      300.0,
+      150.0
+    ],
+    [
+      300.0,
+      175.0
+    ],
+    [
+      350.0,
+      125.0
+    ],
+    [
+      350.0,
+      150.0
+    ],
+    [
+      350.0,
+      175.0
+    ]
+  ],
+  "raw500_root_candidates": [
+    "/content/drive/MyDrive/ASEEG_RAW_500HZ",
+    "/content/drive/MyDrive/ASEEG/ASEEG_RAW_500HZ"
+  ],
+  "adftd_raw_bids_candidates": [
+    "/content/drive/MyDrive/MTDNET_DATASETS/ds004504",
+    "/content/drive/MyDrive/ASEEG/ds004504"
+  ],
+  "log_every_batches": 10
+}

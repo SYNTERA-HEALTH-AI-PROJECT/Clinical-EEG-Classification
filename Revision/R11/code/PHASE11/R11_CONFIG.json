@@ -1,0 +1,11 @@
+{
+  "source_root": "/content/drive/MyDrive/ASEEG",
+  "r09_output_root": "/content/drive/.shortcut-targets-by-id/1KxPf76AequWGEd2x_j1_C228irT5QNwR/ASEEG2/Revision/CLINICAL_EEG_REVISION_RESULTS/R09_CROSS_COHORT",
+  "r11_output_root": "/content/drive/.shortcut-targets-by-id/1KxPf76AequWGEd2x_j1_C228irT5QNwR/ASEEG2/Revision/CLINICAL_EEG_REVISION_RESULTS/R11_REVIEW_CLOSURE_FRESH",
+  "package_root": "/content/R10_R11_RAW_FROM_SCRATCH/PHASE11",
+  "r09_config_override": "",
+  "adftd_raw_bids_root": "",
+  "independent_sz_manifest": "",
+  "independent_ad_manifest": "",
+  "comment": "Never overwrite R09/R10. R11 cache/checkpoints/summaries live only under ASEEG2. Do not claim prospective preregistration post hoc."
+}

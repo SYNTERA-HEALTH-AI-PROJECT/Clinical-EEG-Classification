@@ -1,0 +1,52 @@
+{
+  "source_root": "/content/drive/MyDrive/ASEEG",
+  "r09_output_root": "/content/drive/.shortcut-targets-by-id/1KxPf76AequWGEd2x_j1_C228irT5QNwR/ASEEG2/Revision/CLINICAL_EEG_REVISION_RESULTS/R09_CROSS_COHORT",
+  "r09_config": "/content/drive/.shortcut-targets-by-id/1KxPf76AequWGEd2x_j1_C228irT5QNwR/ASEEG2/Revision/CLINICAL_EEG_REVISION_RESULTS/R09_CROSS_COHORT/00_CONFIG/R09_CONFIG_INTEGRATED.json",
+  "output_root": "/content/drive/.shortcut-targets-by-id/1KxPf76AequWGEd2x_j1_C228irT5QNwR/ASEEG2/Revision/CLINICAL_EEG_REVISION_RESULTS/R10_RECIPE_AUGMENTATION_FRESH",
+  "targets": [
+    "ADFTD_BINARY"
+  ],
+  "repeats": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "augmentations": [
+    "time_reverse",
+    "temporal_mask",
+    "electrode_shuffle",
+    "all_three"
+  ],
+  "augmentation": {
+    "time_reverse_probability": 0.5,
+    "temporal_mask_probability": 0.5,
+    "temporal_mask_fraction": 0.1,
+    "electrode_shuffle_probability": 0.5
+  },
+  "shap": {
+    "jobs_per_target": 15,
+    "test_participants_per_job": 1,
+    "windows_per_participant": 2,
+    "train_background_windows": 8,
+    "nsamples": [
+      32,
+      128,
+      512
+    ]
+  },
+  "statistics": {
+    "bootstrap_repeats": 2000,
+    "bootstrap_seed": 51119
+  },
+  "safety": {
+    "require_R09_baseline_complete": true,
+    "require_paired_test_ids": true
+  }
+}

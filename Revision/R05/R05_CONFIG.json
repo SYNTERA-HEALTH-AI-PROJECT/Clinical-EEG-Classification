@@ -1,0 +1,27 @@
+{
+  "revision_results_root": "/content/drive/MyDrive/ASEEG/Revision/CLINICAL_EEG_REVISION_RESULTS",
+  "r03_results_root": "/content/drive/MyDrive/ASEEG/Revision/CLINICAL_EEG_REVISION_RESULTS/R03_LEAKAGE_RUNS_V2",
+  "output_root": "/content/drive/MyDrive/ASEEG2/Revision/CLINICAL_EEG_REVISION_RESULTS/R05_ADFTD_ROBUSTNESS",
+  "official_repo": "/content/MTDNet",
+  "official_repo_url": "https://github.com/unimib-islab/MTDNet.git",
+  "official_commit": "d545846321331d74684a3f86e20d9e0a7bb4b20d",
+  "adftd_archives": {
+    "binary_zip": "/content/drive/MyDrive/MTDNET_DATASETS/Phase13_AD_binary_ready.zip",
+    "ftd_addon_zip": "/content/drive/MyDrive/MTDNET_DATASETS/Phase15_ADFTD_FTD_addon.zip",
+    "cache_root": "/content/drive/MyDrive/ASEEG2/Revision/CLINICAL_EEG_REVISION_RESULTS/R05_ADFTD_PREPARED_CACHE",
+    "reuse_r04_cache_root": "/content/drive/MyDrive/ASEEG2/Revision/CLINICAL_EEG_REVISION_RESULTS/R04_ADFTD_PREPARED_CACHE"
+  },
+  "epochs": 80,
+  "batch_size": 256,
+  "learning_rate": 0.0005,
+  "weight_decay": 1e-08,
+  "scheduler_gamma": 0.98,
+  "num_workers": 2,
+  "model_seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "bootstrap_draws": 5000,
+  "log_every_batches": 10
+}

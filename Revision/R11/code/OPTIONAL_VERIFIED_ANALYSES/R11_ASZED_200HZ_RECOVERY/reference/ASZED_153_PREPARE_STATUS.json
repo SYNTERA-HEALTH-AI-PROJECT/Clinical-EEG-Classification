@@ -1,0 +1,42 @@
+{
+  "status": "BLOCKED_SIGNAL_DUPLICATES",
+  "n_original_source": 153,
+  "n_header_eligible": 153,
+  "n_prepared": 153,
+  "class_counts": {
+    "SZ": 76,
+    "HC": 77
+  },
+  "n_cache_failed": 0,
+  "common_channels": [
+    "Fp1",
+    "Fp2",
+    "F7",
+    "F3",
+    "Fz",
+    "F4",
+    "F8",
+    "T7",
+    "C3",
+    "Cz",
+    "C4",
+    "T8",
+    "P7",
+    "P3",
+    "Pz",
+    "P4",
+    "P8",
+    "O1",
+    "O2"
+  ],
+  "integrity": {
+    "status": "FAILED_CROSS_SUBJECT_REUSE",
+    "n_subjects_checked": 153,
+    "n_windows_hashed": 1345,
+    "n_exact_duplicated_cross_subject_windows": 175,
+    "n_subjects_involved": 26,
+    "n_subject_pairs_detected": 25,
+    "warning": "An exact-window hash check does not prove absence of near-duplicate or differently processed reused signals."
+  },
+  "scientific_warning": "Within-cohort training only. Not untouched external evaluation. ASZED phase semantics and site/frequency confounding must be reported; ADFSU physical amplitude unit is not verified."
+}

@@ -1,0 +1,8 @@
+dataset_id,disease_family,independence_group,active,channel_verified,recording_state,expected_channels,notes
+ASEEG_EC,SZ,ASEEG,false,false,EC,19,Original ASEEG public channel order unresolved; within-cohort only until mapped
+ASEEG_EO,SZ,ASEEG,false,false,EO,19,Original ASEEG public channel order unresolved; do not treat EO as independent cohort
+WARSAW_SZ,SZ,WARSAW_2017,false,true,EC,19,Independent SZ RepOD cohort; label and channel evidence required
+MOSCOW_SZ,SZ,MOSCOW_MSU,false,false,unknown,16,Adolescent cohort; do not extrapolate adult transfer
+ADFTD_BINARY,AD,OPENNEURO_DS004504,false,true,unknown,19,AD vs HC only; 500 Hz derivatives
+FSU_AD,AD,FSU_AD_UNVERIFIED,false,false,unknown,19,Require distinct dataset provenance before enabling
+BRAINLAT_AD,AD,BRAINLAT_SYNAPSE,false,false,unknown,19,Requires approved access and montage confirmation

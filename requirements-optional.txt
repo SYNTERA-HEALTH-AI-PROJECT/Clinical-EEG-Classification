@@ -1,0 +1,8 @@
+# Extras imported in specific stages; use only for those pipelines.
+shap
+h5py
+psutil
+requests
+notebook
+ipykernel
+pytest

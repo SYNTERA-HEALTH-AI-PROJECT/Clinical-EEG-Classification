@@ -1,0 +1,46 @@
+{
+  "r03_results_root": "/content/drive/MyDrive/ASEEG/Revision/CLINICAL_EEG_REVISION_RESULTS/R03_LEAKAGE_RUNS_V2",
+  "r02_results_root": "",
+  "adftd_archives": {
+    "binary_zip": "/content/drive/MyDrive/MTDNET_DATASETS/Phase13_AD_binary_ready.zip",
+    "ftd_addon_zip": "/content/drive/MyDrive/MTDNET_DATASETS/Phase15_ADFTD_FTD_addon.zip",
+    "cache_root": "/content/drive/MyDrive/ASEEG/Revision/CLINICAL_EEG_REVISION_RESULTS/R04_ADFTD_PREPARED_CACHE"
+  },
+  "data": {
+    "ASEEG_EC": {
+      "kind": "aseeg_npz",
+      "root": "/content/drive/MyDrive/ASEEG_MTDNET_PHASE2/all_windows",
+      "sfreq": 128,
+      "qc_retention_csv": "retention_inputs/ASEEG_EC_retention.csv"
+    },
+    "ASEEG_EO": {
+      "kind": "aseeg_npz",
+      "root": "/content/drive/MyDrive/ASEEG_EO_FULL_V5/WORK/01_all_windows",
+      "sfreq": 128,
+      "qc_retention_csv": "retention_inputs/ASEEG_EO_retention.csv"
+    },
+    "ADFTD_BINARY": {
+      "kind": "adftd_archive",
+      "annotation": "annot_all_hc-ad.csv",
+      "sfreq": 500
+    },
+    "ADFTD_THREECLASS": {
+      "kind": "adftd_archive",
+      "annotation": "annot_all_hc-ftd-ad.csv",
+      "sfreq": 500
+    }
+  },
+  "output_root": "/content/drive/MyDrive/ASEEG/Revision/CLINICAL_EEG_REVISION_RESULTS/R04_BASELINES_CONFOUNDS_RESUME",
+  "classical_trials": 30,
+  "permutation_draws": 1000,
+  "matched_draws": 1000,
+  "eegnet_epochs": 30,
+  "eegnet_train_windows_per_participant_per_epoch": 64,
+  "eegnet_batch_size": 64,
+  "eegnet_predict_batch_size": 128,
+  "model_seeds": [
+    2026,
+    2027,
+    2028
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "r06_root": "/content/drive/MyDrive/ASEEG2/Revision/CLINICAL_EEG_REVISION_RESULTS/R06_QC_FACTORIAL",
+  "r06_root_fallbacks": [
+    "/content/drive/MyDrive/ASEEG/Revision/CLINICAL_EEG_REVISION_RESULTS/R06_QC_FACTORIAL",
+    "/content/drive/MyDrive/ASEEG2/Revision/R06_QC_FACTORIAL"
+  ],
+  "out_root": "/content/drive/MyDrive/ASEEG2/Revision/CLINICAL_EEG_REVISION_RESULTS/R07_XAI_RELIABILITY",
+  "repo": "/content/MTDNet",
+  "official_repo_url": "https://github.com/unimib-islab/MTDNet.git",
+  "official_commit": "d545846321331d74684a3f86e20d9e0a7bb4b20d",
+  "conditions": {
+    "ASEEG_EC": "/content/drive/MyDrive/ASEEG_MTDNET_PHASE2/all_windows",
+    "ASEEG_EO": "/content/drive/MyDrive/ASEEG_EO_FULL_V5/WORK/01_all_windows"
+  },
+  "analysis": {
+    "train_policy": "ALL",
+    "repeats": [1,2,3,4,5,6,7,8,9,10],
+    "folds": [1,2,3,4,5],
+    "seeds": [2026,2027,2028],
+    "subjects_per_job": 3,
+    "windows_per_draw": 6,
+    "window_draws": 3,
+    "ig_steps": 16,
+    "predict_batch": 96,
+    "perm_reps": 1000,
+    "participant_bootstrap": 2000,
+    "shap_windows": 3,
+    "shap_bg_windows": 8,
+    "shap_nsamples": [32,128,512],
+    "shap_subjects_per_job": 1,
+    "ablation_repeats": [1],
+    "ablation_modes": ["top3", "random3", "top5"],
+    "ablation_epochs": 30,
+    "ablation_windows_per_participant": 64,
+    "ablation_batch": 128,
+    "ablation_lr": 0.0005,
+    "ablation_weight_decay": 1e-8,
+    "ablation_gamma": 0.98,
+    "label_random_epochs": 10,
+    "synthetic_epochs": 15
+  }
+}

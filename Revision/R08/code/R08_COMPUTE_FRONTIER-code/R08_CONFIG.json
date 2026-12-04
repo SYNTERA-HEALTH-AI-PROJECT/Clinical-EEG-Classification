@@ -1,0 +1,36 @@
+{
+  "output_root": "/content/drive/MyDrive/ASEEG2/Revision/CLINICAL_EEG_REVISION_RESULTS/R08_COMPUTE_FRONTIER",
+  "repo": "/content/MTDNet",
+  "repo_url": "https://github.com/unimib-islab/MTDNet.git",
+  "official_commit": "d545846321331d74684a3f86e20d9e0a7bb4b20d",
+  "r06_root_candidates": [
+    "/content/drive/MyDrive/ASEEG2/Revision/CLINICAL_EEG_REVISION_RESULTS/R06_QC_FACTORIAL",
+    "/content/drive/MyDrive/ASEEG/Revision/CLINICAL_EEG_REVISION_RESULTS/R06_QC_FACTORIAL"
+  ],
+  "r04_task_roots": {},
+  "r04_base_candidates": [
+    "/content/drive/MyDrive/ASEEG2/Revision/CLINICAL_EEG_REVISION_RESULTS/R04_BASELINES_CONFOUNDS_RESUME",
+    "/content/drive/MyDrive/ASEEG/Revision/CLINICAL_EEG_REVISION_RESULTS/R04_BASELINES_CONFOUNDS_RESUME",
+    "/content/drive/MyDrive/ASEEG3/Revision/CLINICAL_EEG_REVISION_RESULTS/R04_BASELINES_CONFOUNDS_RESUME"
+  ],
+  "reported_paper_reference": {
+    "parameters_approx": 20500,
+    "flops_approx": 1800000,
+    "source": "Zini et al. MTDNet, Biomedical Signal Processing and Control, 2026",
+    "status": "PUBLISHED_REPORT_ONLY_UNVERIFIED_CONFIGURATION"
+  },
+  "reference_model_config": null,
+  "profile": {
+    "cpu_threads": 2,
+    "warmup": 8,
+    "iterations": 40,
+    "batch_sizes": [1, 16, 64],
+    "devices": ["cpu", "cuda"],
+    "participant_windows_for_estimate": 600,
+    "model_config": {"in_nch": 19, "first_layer_ch": 64, "lstm_nch": 16, "post_lin_weights": [16]},
+    "candidate_first_layer_ch": [16, 24, 32, 48, 64],
+    "candidate_lstm_nch": [8, 16]
+  },
+  "profiles_expected": 24,
+  "measurement_policy": "SAME_HARDWARE_ONLY; NO FICTITIOUS FLOPS FOR CLASSICAL MODELS; STRUCTURE_ONLY_IF_CHECKPOINT_MISSING"
+}

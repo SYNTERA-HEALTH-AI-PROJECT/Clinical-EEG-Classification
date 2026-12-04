@@ -1,0 +1,3 @@
+dataset_id,participant_id,diagnosis,sex,site,filepath,sfreq,channels,unit,input_layout,source_identifier
+WARSAW_SZ,case001,SZ,M,WARSAW,/content/drive/MyDrive/EEG_EXTERNAL/WARSAW/s01.edf,250,"Fp1,Fp2,F7,F3,Fz,F4,F8,T7,C3,Cz,C4,T8,P7,P3,Pz,P4,P8,O1,O2",V,mne_edf,doi:10.18150/repod.0107441
+WARSAW_SZ,control001,HC,F,WARSAW,/content/drive/MyDrive/EEG_EXTERNAL/WARSAW/h01.edf,250,"Fp1,Fp2,F7,F3,Fz,F4,F8,T7,C3,Cz,C4,T8,P7,P3,Pz,P4,P8,O1,O2",V,mne_edf,doi:10.18150/repod.0107441
