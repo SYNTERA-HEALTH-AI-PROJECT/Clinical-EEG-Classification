@@ -18,5 +18,5 @@ The project studies how participant-independent evaluation, window leakage, qual
 
 ## Set up
 
-1. Use a Python environment compatible with your operating system and PyTorch installation. See `requirements.txt` .
+1. Use a Python environment compatible with your operating system and PyTorch installation. See `requirements.txt`.
 2. Obtain the datasets separately from their authorized providers.
