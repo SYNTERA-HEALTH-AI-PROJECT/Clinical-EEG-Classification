@@ -1,0 +1,18 @@
+{
+  "manifest": "LOCAL_PRIVATE_DATA/manifest.csv",
+  "task": "ASEEG_EC",
+  "mode": "fair",
+  "output_root": "LOCAL_PRIVATE_OUTPUT/R13_fair_60",
+  "official_repo": "LOCAL_EXTERNAL/MTDNet",
+  "sampling_rate": 128,
+  "repeats": 3,
+  "outer_folds": 5,
+  "inner_folds": 4,
+  "seeds": [
+    2026,
+    2027
+  ],
+  "candidates": 30,
+  "epochs": 40,
+  "batch_size": 64
+}
