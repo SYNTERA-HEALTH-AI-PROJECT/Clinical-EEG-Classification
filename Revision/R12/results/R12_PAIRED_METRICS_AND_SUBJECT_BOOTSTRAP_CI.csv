@@ -1,0 +1,13 @@
+metric,comparison,mean,ci95_low,ci95_high,unit
+bacc,none,0.5705938697318006,0.4895274584929758,0.6507539112388251,mean of 30 complete participant-OOF runs
+bacc,shuffle_on,0.5921296296296297,0.503793901660281,0.6840014367816094,mean of 30 complete participant-OOF runs
+bacc,shuffle_on_minus_none,0.02153575989782885,-0.041525383141762316,0.0825866060025543,paired difference in mean of 30 OOF runs
+accuracy,none,0.5743589743589744,0.4953717948717949,0.6533589743589746,mean of 30 complete participant-OOF runs
+accuracy,shuffle_on,0.5984615384615386,0.5097435897435897,0.6902692307692311,mean of 30 complete participant-OOF runs
+accuracy,shuffle_on_minus_none,0.02410256410256411,-0.03846153846153855,0.08514102564102585,paired difference in mean of 30 OOF runs
+auroc,none,0.6177522349936143,0.5162515964240103,0.717563856960409,mean of 30 complete participant-OOF runs
+auroc,shuffle_on,0.6424968071519795,0.5280611430395913,0.7528751596424009,mean of 30 complete participant-OOF runs
+auroc,shuffle_on_minus_none,0.02474457215836525,-0.04326388888888915,0.09080779054916979,paired difference in mean of 30 OOF runs
+brier,none,0.28061190625623295,0.22961580158546957,0.3327252693781434,mean of 30 complete participant-OOF runs
+brier,shuffle_on,0.2937216842887149,0.22636168907252197,0.3622615273409831,mean of 30 complete participant-OOF runs
+brier,shuffle_on_minus_none,0.013109778032482028,-0.026532888220681082,0.053495063055060924,paired difference in mean of 30 OOF runs
